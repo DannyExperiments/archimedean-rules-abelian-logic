@@ -1,0 +1,1 @@
+1081 cutoff checks; 57152 pole-bound checks. Infinite rule validity is proved in PROOF.md.

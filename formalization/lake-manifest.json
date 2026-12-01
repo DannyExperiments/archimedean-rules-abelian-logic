@@ -1,0 +1,6 @@
+{"version": "1.2.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "archimedean_rules_abelian_logic",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

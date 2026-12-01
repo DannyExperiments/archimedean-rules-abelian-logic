@@ -1,0 +1,5 @@
+name = "archimedean_rules_abelian_logic"
+version = "1.0.0"
+defaultTargets = ["Supporting"]
+[[lean_lib]]
+name = "Supporting"

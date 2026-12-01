@@ -1,0 +1,8 @@
+title = 'Discrete limits at a rational pole'
+subtitle = 'Bounded substituted terms have values in one discrete subgroup at the selected pole.'
+formula = 'Two rules for real and integer consequence'
+alt = 'The lower-bound cutoff lets one use the plain rule for real consequence. In the integer countermodel, the local limit of each bounded term lies in a discrete subgroup, where a positive sequence cannot keep decreasing.'
+notes = ['The lower-bound cutoff lets one use the plain', 'rule for real consequence. In the integer', 'countermodel, the local limit of each bounded', 'term lies in a discrete subgroup, where a', 'positive sequence cannot keep decreasing.']
+lines = [('grid', [(-1.05, 0, -0.6), (1.01, 0, -0.6)]), ('grid', [(-1.05, 0, -0.19999999999999996), (1.01, 0, -0.19999999999999996)]), ('grid', [(-1.05, 0, 0.20000000000000007), (1.01, 0, 0.20000000000000007)]), ('grid', [(-1.05, 0, 0.6000000000000002), (1.01, 0, 0.6000000000000002)]), ('axis', [(0, 0, -0.72), (0, 0, 0.82)]), ('tangent', [(-0.93, -0.12, -0.45), (-0.65, -0.12, -0.21)]), ('tangent', [(-0.65, -0.12, -0.21), (-0.37, -0.12, 0.01)]), ('tangent', [(-0.37, -0.12, 0.01), (-0.12, -0.12, 0.19)]), ('tangent', [(0.93, -0.12, -0.45), (0.65, -0.12, -0.21)]), ('tangent', [(0.65, -0.12, -0.21), (0.37, -0.12, 0.01)]), ('tangent', [(0.37, -0.12, 0.01), (0.12, -0.12, 0.19)])]
+dots = [('open', (0, 0, -0.6)), ('open', (0, 0, -0.19999999999999996)), ('open', (0, 0, 0.20000000000000007)), ('open', (0, 0, 0.6000000000000002)), ('focus', (0, 0, 0.2))]
+labels = [('0/d', (0, 0, -0.6), 5, -16), ('1/d', (0, 0, -0.19999999999999996), 5, -16), ('2/d', (0, 0, 0.20000000000000007), 5, -16), ('3/d', (0, 0, 0.6000000000000002), 5, -16), ('limit', (0, 0, 0.2), -32, -15)]

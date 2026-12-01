@@ -1,0 +1,2 @@
+'AbelianRules.cutoff' depends on axioms: [propext, Quot.sound]
+'AbelianRules.noPositiveIntegerChain' depends on axioms: [propext, Quot.sound]

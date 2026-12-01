@@ -1,0 +1,100 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\DeclareFontShape{OT1}{cmr}{bx}{n}{<5><6><7><8><9><10><10.95><12><14.4><17.28><20.74><24.88> cmbx10}{}
+\DeclareFontShape{OML}{cmm}{m}{it}{<5><6><7><8> cmmi8 <9> cmmi9 <10><10.95><12><14.4><17.28><20.74><24.88> cmmi10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<5><6><7><8> cmsy8 <9> cmsy9 <10><10.95><12><14.4><17.28><20.74><24.88> cmsy10}{}
+\raggedbottom
+\emergencystretch=2em
+\title{Two infinitary axiomatization questions in Abelian logic}
+\date{1 December 2026}
+\begin{document}
+\begin{abstract}
+The ordinary Archimedean rule axiomatizes real Abelian consequence over the finitary base logic. The proposed pair of rules for integer consequence is incomplete, as shown by a countable lattice group of functions with discrete local limits at rational poles.
+\end{abstract}
+\maketitle
+See \cite{source} for the original problem.
+
+The two results answer distinct questions in the same source. The signs and integer multipliers in the function-model proof are kept separate from the plain rule derivation.
+
+\section*{Q4651}
+
+Yes: Ab + (Arch) is exactly the infinitary consequence relation of the ordered additive real numbers.
+
+\subsection*{Source and conventions}
+
+Petr Cintula, Filip Jankovec, Carles Noguera, \emph{Superabelian logics}, \href{https://doi.org/10.1017/S1755020326101129}{version of record, \S{}3 immediately after Theorem 3.4, p.229}, asks whether ``the rule (Arch) itself would suffice on its own to axiomatize rAb''. See also \href{https://arxiv.org/pdf/2409.20170v5\#page=13}{author v5, PDF p.13}. Designated values are nonnegative, t denotes zero, a\ensuremath{\to}b denotes b-a, and the lattice connectives are minimum and maximum. The rule (Arch) infers \ensuremath{\varphi} from all \ensuremath{\psi}\ensuremath{\to}n\ensuremath{\cdot}\ensuremath{\varphi} for n\ensuremath{\ge}0. In the disjunctive rule each premise and the conclusion is joined with the same arbitrary \ensuremath{\chi}.
+
+\subsection*{Derivation}
+
+Put \ensuremath{\psi}\ensuremath{{}_0}=\ensuremath{\psi}\ensuremath{\wedge}t and \ensuremath{\xi}=\ensuremath{\varphi}\ensuremath{\vee}\ensuremath{\chi}. For each n\ensuremath{\ge}0 the following is an ordinary, one-premise Ab consequence:
+\begin{quote}\small\begin{verbatim}
+((psi -> nvarphi) vee chi)  vdash_Ab  (psi_0 -> nxi).
+\end{verbatim}\end{quote}
+Indeed, consider real values at which the premise is nonnegative. If \ensuremath{\chi}\ensuremath{\ge}0, then \ensuremath{\xi}\ensuremath{\ge}0 and \ensuremath{\psi}\ensuremath{{}_0}\ensuremath{\le}0, so n\ensuremath{\xi}\ensuremath{\ge}\ensuremath{\psi}\ensuremath{{}_0}. If \ensuremath{\chi}<0, then n\ensuremath{\varphi}-\ensuremath{\psi}\ensuremath{\ge}0, and n\ensuremath{\xi}\ensuremath{\ge}n\ensuremath{\varphi}\ensuremath{\ge}\ensuremath{\psi}\ensuremath{\ge}\ensuremath{\psi}\ensuremath{{}_0}. This is finitary, so it is an Ab consequence by finite strong completeness for the real ordered group (Corollary 2.18 and following paragraph of the source; equivalently the cited classical semantics of Ab). The argument includes n=0.
+
+Now use all these Ab consequences and one instance of plain (Arch), with \ensuremath{\psi}\ensuremath{{}_0} and \ensuremath{\xi} in place of \ensuremath{\psi} and \ensuremath{\varphi}. Its conclusion is \ensuremath{\xi}=\ensuremath{\varphi}\ensuremath{\vee}\ensuremath{\chi}. This derives every instance of (Arch)\textasciicircum{}\ensuremath{\vee}, without assuming an infinitary deduction theorem or semilinearity of Ab+(Arch). Theorem 3.4 identifies the resulting extension with real consequence. The reverse containment holds directly by soundness on the reals. Thus the equality holds for arbitrary premise sets.
+
+\subsection*{Source and overlap check, November 30, 2026}
+
+The publisher final and April 2026 author revision v5 both pose the question; \href{https://www.karlin.mff.cuni.cz/~jankovec/}{the author's publication list} lists this journal paper, and \href{https://dspace.cuni.cz/handle/20.500.11956/212883?show=full}{the September dissertation record} identifies the same project (full text not independently accessible in this pass; catalog reports pp.20--22 retain the questions). Searches on the paper title, the exact open question, the Archimedean rule, disjunctive closure, and the negative-part cutoff did not locate an earlier deduction. Lemma 3.2 gives equivalences on the specified linearly ordered models and Theorem 3.4 uses the disjunctive rule as an axiom; neither gives the syntactic derivation from the plain rule. The new step is replacing \ensuremath{\psi} by its nonpositive part, rendering each premise transfer finitary. This is a short direct proof of the posed question, not a priority certification.
+
+\section*{Q4652}
+
+Ab + (Arch)\textasciicircum{}\ensuremath{\vee} + (IDC)\textasciicircum{}\ensuremath{\vee} is strictly weaker than integer consequence. The witness is a countable-premise entailment, together with a countable lattice-ordered group validating both proposed rules while refuting this entailment.
+
+\subsection*{Source}
+
+Petr Cintula, Filip Jankovec, Carles Noguera, \emph{Superabelian logics}, \href{https://doi.org/10.1017/S1755020326101129}{version of record, \S{}3 Conjecture 3.8, printed p.231}; \href{https://arxiv.org/pdf/2409.20170v5\#page=15}{author v5, PDF p.15}. The conjecture states: ``The logic \ensuremath{\vDash}Z is the extension of Ab by the rules (Arch)\ensuremath{\vee} and (IDC)\ensuremath{\vee}.'' Designated values are nonnegative, t denotes zero, and a\ensuremath{\to}b denotes b-a. On each point where the added disjunct \ensuremath{\chi} is negative, the premises of (IDC)\textasciicircum{}\ensuremath{\vee} impose \texttt{2a\_\{n+1\}\allowbreak <=\allowbreak a\_n\allowbreak <=\allowbreak 4a\_\{n+1\}} for every n\ensuremath{\ge}0. Its conclusion is \texttt{(-a\_0)veechi}.
+
+\subsection*{1. An explicit integer entailment}
+
+Enumerate [0,1]\ensuremath{\cap}Q without repetitions as r\_j=p\_j/q\_j, j\ensuremath{\ge}0, in lowest terms, with positive denominators. Choose positive rational \ensuremath{\epsilon}\_j smaller than |r\_j-r\_i| for each i<j (e.g. half the minimum of 1 and those distances). Choose positive integers K\_\{j,n\} with \texttt{K\_\{j,n\}\allowbreak q\_j\allowbreak epsilon\_j\allowbreak >=\allowbreak n(n+1)} for j\ensuremath{\ge}0, n\ensuremath{\ge}1. Use variables u,x,y\_j, and abbreviate absolute value by v\ensuremath{\vee}(-v).
+
+Let \ensuremath{\Gamma} assert x\ensuremath{\ge}0, u-x\ensuremath{\ge}0, and, for all j\ensuremath{\ge}0 and n\ensuremath{\ge}1,
+\begin{quote}\small\begin{verbatim}
+y_j + K_{j,n}|q_j x - p_j u| - n u >= 0.
+\end{verbatim}\end{quote}
+Here each assertion a\ensuremath{\ge}0 is simply the premise formula a. There is no extra constant or operation: integer multiples, signed sums and absolute values are expressible using the Ab connectives.
+
+In any integer valuation satisfying \ensuremath{\Gamma}, u\ensuremath{\ge}0. If u>0, then x/u=r\_j for some j, and the j-th family of constraints forces y\_j\ensuremath{\ge}n u for all n. This is impossible. Thus \ensuremath{\Gamma} entails -u over Z.
+
+\subsection*{2. A group refuting the entailment}
+
+Let D be the irrational points of [0,1]. On D put 1(t)=1, X(t)=t, and
+\begin{quote}\small\begin{verbatim}
+Y_j(t)=max(0, epsilon_j/|t-r_j| - 1).
+\end{verbatim}\end{quote}
+Let G be the lattice-ordered subgroup of R\textasciicircum{}D generated by 1, X and all Y\_j, with the pointwise order and operations. The set G is countable. Under u=1, x=X, y\_j=Y\_j, \ensuremath{\Gamma} holds: where d=|t-r\_j| is at most \ensuremath{\epsilon}\_j/(n+1), Y\_j\ensuremath{\ge}n; elsewhere K\_\{j,n\} q\_j d\ensuremath{\ge}n. In both cases the other summand is nonnegative. But -u is negative throughout D.
+
+The finitary logic Ab and (Arch)\textasciicircum{}\ensuremath{\vee} are valid in G pointwise, since they are valid on the reals. For (IDC)\textasciicircum{}\ensuremath{\vee} we need a separate argument because a decreasing chain of the designated kind can exist in R.
+
+\subsection*{3. Local bounded terms have discrete limits at rational poles}
+
+Fix j. For i\ensuremath{\ne}j, Y\_i extends continuously across r\_j with rational value there. For i>j that value is zero by the cutoff \ensuremath{\epsilon}\_i. Consequently the group L\_j generated in R by 1, r\_j, and Y\_i(r\_j) for i<j is a discrete subgroup: all these finitely many numbers have a common positive denominator.
+
+Suppose f\ensuremath{\in}G is bounded on D in a neighborhood of r\_j. Write f as a finite expression using pointwise minima and maxima of integer linear combinations of the generators. Such a form exists by distributing addition across min/max and interchanging min/max under negation. Every linear leaf is cY\_j+h, where c\ensuremath{\in}Z and h extends continuously to r\_j with h(r\_j)\ensuremath{\in}L\_j. Thus the leaf has a two-sided limit in the extended real line (relative to [0,1]); if c\ensuremath{\ne}0 the limit is the infinity of its sign, and otherwise the limit lies in L\_j. Finite min and max commute with limits in the extended real line. The resulting limit is one of those finitely many leaf limits. Boundedness excludes the infinities. In particular f has a finite limit in L\_j. The same argument applies at 0 or 1 from within [0,1].
+
+\subsection*{4. The group validates (IDC)\textasciicircum{}\ensuremath{\vee} for every substitution}
+
+Let a\_n, \ensuremath{\chi} be \emph{any} elements of G and suppose all the disjoined IDC premises hold. If the conclusion fails, there is t\ensuremath{{}_0}\ensuremath{\in}D where a\ensuremath{{}_0}(t\ensuremath{{}_0})>0 and \ensuremath{\chi}(t\ensuremath{{}_0})<0. The terms a\ensuremath{{}_0} and \ensuremath{\chi} involve only finitely many poles. Choose a nonempty open interval around t\ensuremath{{}_0} avoiding those poles, and shrink it so their continuous extensions have a\ensuremath{{}_0}>0 and \ensuremath{\chi}<0, and so a\ensuremath{{}_0} is bounded there. Choose a rational r\_j in this interval.
+
+On D there, the two premises at each n give \texttt{a\_n/4\allowbreak <=\allowbreak a\_\{n+1\}\allowbreak <=\allowbreak a\_n/2}. In particular for each n, \texttt{a\_0/4\textasciicircum{}n\allowbreak <=\allowbreak a\_n\allowbreak <=\allowbreak a\_0/2\textasciicircum{}n}. Each a\_n is locally bounded at r\_j even though there is no limit on how many poles the sequence as a whole uses. Section 3 gives limits b\_n\ensuremath{\in}L\_j, obeying \texttt{0<b\_0/4\textasciicircum{}n\allowbreak <=\allowbreak b\_n\allowbreak <=\allowbreak b\_0/2\textasciicircum{}n}. This is impossible in a discrete subgroup. The conclusion holds, proving rule validity.
+
+The consequence relation on G is structural, includes Ab, and validates both infinitary rules under arbitrary formula substitutions. It therefore includes their syntactic extension. Section 2 shows that extension cannot derive the integer entailment in Section 1. Conversely the proposed rules hold on Z: for (IDC)\textasciicircum{}\ensuremath{\vee} a negative extra disjunct would force a decreasing positive integer chain if its conclusion failed. The separation is strict.
+
+\subsection*{Prior comparison, November 30, 2026}
+
+The publisher final and latest author revision v5 both explicitly state Conjecture 3.8. The author's \href{https://www.karlin.mff.cuni.cz/~jankovec/}{publication list} does not list a follow-up on this conjecture; the \href{https://dspace.cuni.cz/handle/20.500.11956/212883?show=full}{later dissertation record} was checked (full thesis text not independently accessible in this pass, catalog records its retention of the conjecture). Targeted exact-title and conjecture-number searches, including integer Abelian consequence, infinitesimal/decreasing chain axioms and semilinearity, found no matching answer. Theorem 3.7 classifies linearly ordered Archimedean models of IDC; our model is not linearly ordered. The source's lexicographic example fails Arch and therefore cannot do this job. Our model is a subgroup of a product of real chains, but the individual real evaluations do not validate IDC. No appeal to closure of infinitary rules under arbitrary homomorphic images is made. No priority or peer-review claim.
+
+\section*{Verification and disclosure}
+The Lean file supplies supporting checks for the ordered-integer premise transfer and obstruction to an infinite positive descending integer chain.
+Finite replays illustrate particular instances. The arguments above establish the general statements.
+The manuscript and its evidence have undergone internal AI-assisted review.
+\bibliographystyle{amsplain}
+\nocite{*}
+\bibliography{references}
+\end{document}
